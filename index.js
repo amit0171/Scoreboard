@@ -31,7 +31,7 @@ function StartGame()
 
                         if(homePoint > awayPoint)
                         {
-                            gameResult = "Home won!";
+                            gameResult = "Vipers won!";
                             popper = 'block';
                         }
                         else if(awayPoint === homePoint)
@@ -40,7 +40,7 @@ function StartGame()
                             popper = 'none';
                         }
                         else{
-                           gameResult = "Away won!"; 
+                           gameResult = "Titans won!"; 
                            popper = 'block';
                         }
                          awayPoint = 0;
