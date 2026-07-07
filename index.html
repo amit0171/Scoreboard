@@ -1,0 +1,73 @@
+<!Doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width = device-width, initial-scale=1.0"> 
+        <title>Baseball Scoreboard | It's game day</title>
+        <link rel="stylesheet" href="index.css">
+        <link href="https://googleapis.com" rel="stylesheet">
+    </head>
+    <body>
+        <main>
+            <section>
+                <h2>WELCOME EVERYONE!</h2>
+            </section>
+
+            <section>
+                <div class="timer-box" id="timer-container-el">
+                    <h1 class="timer" id="timer-box-el">01:00</h1>
+                    <h1 class="winner" id="winner-container">Test</h1>
+                </div>   
+            </section>
+
+
+            <section class="split-container">
+                <div class="col" id="left">
+                    <div class="home">
+                        <h1>HOME</h1>   
+                    </div>  
+                    <div class="scorebox" id="homeCard">
+                        <h1 class="scores" id="home-point-el">0</h1>
+                    </div> 
+                    <div class="addScore">
+                        <button class="score-points" onclick="addPoints(1, 1)">+1</button>
+                        <button class="score-points" onclick="addPoints(2, 1)">+2</button>
+                        <button class="score-points" onclick="addPoints(3, 1)">+3</button>
+                    </div>    
+                </div> 
+                
+                <div class="col" id="right">
+                    <div class="away">
+                        <h1>AWAY</h1> 
+                    </div> 
+                    <div class="scorebox" id="awayCard">
+                        <h1 class="scores" id="away-point-el">0</h1>
+                    </div>
+                    <div class="addScore">
+                        <button class="score-points" onclick="addPoints(1, 2)">+1</button>
+                        <button class="score-points" onclick="addPoints(2, 2)">+2</button>
+                        <button class="score-points" onclick="addPoints(3, 2)">+3</button>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="game-btn">
+                    <button class="new-game-btn" id="btn-element" onclick="StartGame()">LET'S PLAY</button>
+                    <button class="refresh-score" id="refresh-btn-element" onclick="RefreshScoreBoard()">
+                        REFRESH
+                    </button>
+                </div>
+            </section>
+            <div class="partyPopper" id="party-popper-el">
+                <img src="./assets/partypopper-trans.gif" class="party-poppergif" />
+            </div>
+            <div class="toast-container">
+                <div class="toast-box" id="toast-box-el">
+                    <span>⚠️ Please start the game first!</span>
+                </div>
+            </div>    
+        </main>
+        <script src="index.js"></script>
+    </body>
+</html>
